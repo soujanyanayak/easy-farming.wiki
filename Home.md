@@ -82,9 +82,9 @@ We use Adam's Hard Optimizer for our model. Our network starts where we call mod
 
 ## 5. References										
 
-[1] David. P. Hughes, Marcel Salathe, "An open access repository of images on plant health to enable the development of mobile disease diagnostics", [Plant Village Data set](https://arxiv.org/abs/1511.08060)  
+[1] David. P. Hughes, Marcel Salathe, "An open access repository of images on plant health to enable the development of mobile disease diagnostics". [arXiv:1511.08060](https://arxiv.org/abs/1511.08060)](https://arxiv.org/abs/1511.08060)  
 
-[2]https://www.turcomat.org/index.php/turkbilmat/article/download/7743/6139/13981 
+[2]Sumit Kumar, Veerendra Chaudhary,Supriya Khaitan Chandra, "Plant Disease Detection Using CNN", Turkish Journal of Computer and Mathematics Education Vol.12 No.12 (2021), 2106-2112.[Turcomat](https://www.turcomat.org/index.php/turkbilmat/article/download/7743/6139/13981)
 
 [3]https://acadpubl.eu/hub/2018-120-6/8/731.pdf   
 
