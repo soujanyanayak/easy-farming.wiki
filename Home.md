@@ -24,7 +24,6 @@ We have the following components: Datasets, Data Processing and Argumentation, S
 
 **A. Datasets:**
 We use Plant Village Dataset. The Plant Village dataset consists of 54303 healthy and unhealthy leaf images divided into 38 categories by species and disease. We analyzed more than 50,000 images of plant leaves with distributed labels from 38 classes and we tried to predict the class of diseases. We resize the image to 256 × 256 pixels and perform optimization and model predictions on this compressed image.
-![DATASET](https://www.turcomat.org/index.php/turkbilmat/article/download/7743/6139/13981)
 
 **B. Data Processing and Argumentation**:
 Image augmentation plays a key role in building an effective image classifier. Though datasets may contain anywhere from hundreds to a couple of thousand training examples, the variety might still not be enough to build an accurate model. Some of the many image augmentation options are flipping the image vertically/horizontally, rotating through various angles and scaling the image. These augmentations help increase the relevant data in a
