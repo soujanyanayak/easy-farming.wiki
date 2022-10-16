@@ -15,7 +15,7 @@ Plant diseases are causing huge losses to farmers and affecting the food supply 
 The goal of our project is to improve the quality and quantity of crop production by detection of diseases in plants using Computer Vision.
 
 ## 2. Development Platform and Target AVD and Device
-
+We will target API 30, Android 11.0, using OpenCV version 4.6.0 in AndroidStudio and will test on Samsung Galaxy S8+
 
 ## 3. Algorithm
 We will be implementing a deep convolutional neural network with TensorFlow.
