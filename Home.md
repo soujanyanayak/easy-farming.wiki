@@ -75,6 +75,7 @@ We use Adam's Hard Optimizer for our model. Our network starts where we call mod
 
 [4] https://medium.com/@yrodriguezmd/modelling-for-leaf-disease-detection-e16554a14bee   
  
+
 [5]https://books.google.com/books?hl=en&lr=&id=sd2cDwAAQBAJ&oi=fnd&pg=PA153&dq=Alvaro+Fuentes,+Sook+Yoon,+Sang+Kim,+and+Dong+Park.+2017.+A+robust+deep-learning-based+detector+for+real-time+tomato+plant+diseases+and+pests+recognition.+Sensors+(Basel)+17,+9+(2017),+2022.&ots=iLrL9LumXz&sig=2ebnvJ5hFyITTsbv3GUiVaomIWs#v=onepage&q&f=false 
 
 
