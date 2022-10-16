@@ -23,11 +23,15 @@ We have the following components: Datasets, Data Processing and Argumentation, S
 
 
 ### 3.1. Datasets
-We use Plant Village Dataset. The Plant Village dataset consists of 54303 healthy and unhealthy leaf images divided into 38 categories by species and disease. We analyzed more than 50,000 images of plant leaves with distributed labels from 38 classes and we tried to predict the class of diseases. We resize the image to 256 × 256 pixels and perform optimization and model predictions on this compressed image.
+We use Plant Village Dataset. The Plant Village dataset consists of 54303 healthy and unhealthy leaf images divided into 38 categories by species and disease. We analyzed more than 50,000 images of plant leaves with distributed labels from 38 classes and we tried to predict the class of diseases. We resize the image to 256 × 256 pixels and perform optimization and model predictions on this compressed image.  
+
+![DataSets](https://github.com/soujanyanayak/easy-farming/blob/main/images/Dataset.png). 
 
 ### 3.2. Data Processing and Argumentation
 Image augmentation plays a key role in building an effective image classifier. Though datasets may contain anywhere from hundreds to a couple of thousand training examples, the variety might still not be enough to build an accurate model. Some of the many image augmentation options are flipping the image vertically/horizontally, rotating through various angles and scaling the image. These augmentations help increase the relevant data in a
-dataset. The size of each image in the Plant Village dataset is found to be 256 x 256 pixels. The data processing and image augmentation are done using Kera’s deep-learning framework.
+dataset. The size of each image in the Plant Village dataset is found to be 256 x 256 pixels. The data processing and image augmentation are done using Kera’s deep-learning framework.  
+
+![](https://github.com/soujanyanayak/easy-farming/blob/main/images/Detailed%20Image.png)   
  
 The augmentation options used for training are as follows:  
  
@@ -36,7 +40,10 @@ The augmentation options used for training are as follows:
 ·Shear - Adjust the shearing angle.  
 
 ### 3.3. System Design
-Steps related to image processing to detect plant diseases
+Steps related to image processing to detect plant diseases. 
+
+![System Design](https://github.com/soujanyanayak/easy-farming/blob/main/images/System%20Design%201.png). 
+ 
  
 The whole process is divided into three stages:  
  
@@ -46,6 +53,7 @@ The whole process is divided into three stages:
  
 3.   CNN classifiers are trained to identify diseases in each plant class. Level 2 results are used to call up a classifier, which is trained to classify various diseases in that plant. If not present, the leaves are classified as "healthy".  
 
+![](https://github.com/soujanyanayak/easy-farming/blob/main/images/System%20Design%202.png).  
 
 
 
@@ -59,7 +67,10 @@ Dropout is a control technology used to reduce neural network readjustment by pr
  
 Then we create two sets (Conv => Relu) * 2 => Pool blocks. Then just a series of fully connected layers (fully connected layers) => Relu.
  
-We use Adam's Hard Optimizer for our model. Our network starts where we call model.fit_generator. Our aim is to add data, train-test data, and the no.of epochs we want to train. For this project, we used a value for epochs of 26.
+We use Adam's Hard Optimizer for our model. Our network starts where we call model.fit_generator. Our aim is to add data, train-test data, and the no.of epochs we want to train. For this project, we used a value for epochs of 26.  
+
+![Graphs](https://github.com/soujanyanayak/easy-farming/blob/main/images/Graphs.png). 
+
 
 
  
