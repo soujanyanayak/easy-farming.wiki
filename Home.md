@@ -77,7 +77,13 @@ We use Adam's Hard Optimizer for our model. Our network starts where we call mod
 ## 4. GUI interface
 
 [[https://github.com/soujanyanayak/easy-farming/blob/main/images/screen1.png]]
+
+***
+
 [[https://github.com/soujanyanayak/easy-farming/blob/main/images/screen2.jpg]]
+
+***
+
 [[https://github.com/soujanyanayak/easy-farming/blob/main/images/screen3.jpg]]
 
 ## 5. References										
