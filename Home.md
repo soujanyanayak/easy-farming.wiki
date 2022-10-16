@@ -22,10 +22,10 @@ We will be implementing a deep convolutional neural network with TensorFlow.
 We have the following components: Datasets, Data Processing and Argumentation, System Design, and  Experimentations and results.
 
 
-### **A. Datasets:**
+### 3.1. Datasets
 We use Plant Village Dataset. The Plant Village dataset consists of 54303 healthy and unhealthy leaf images divided into 38 categories by species and disease. We analyzed more than 50,000 images of plant leaves with distributed labels from 38 classes and we tried to predict the class of diseases. We resize the image to 256 × 256 pixels and perform optimization and model predictions on this compressed image.
 
-### **B. Data Processing and Argumentation**:
+### 3.2. Data Processing and Argumentation**
 Image augmentation plays a key role in building an effective image classifier. Though datasets may contain anywhere from hundreds to a couple of thousand training examples, the variety might still not be enough to build an accurate model. Some of the many image augmentation options are flipping the image vertically/horizontally, rotating through various angles and scaling the image. These augmentations help increase the relevant data in a
 dataset. The size of each image in the Plant Village dataset is found to be 256 x 256 pixels. The data processing and image augmentation are done using Kera’s deep-learning framework.
  
@@ -35,7 +35,7 @@ The augmentation options used for training are as follows:
 ·Brightness - Helps the model to adapt to variations in lighting while feeding images of varying brightness during training.   
 ·Shear - Adjust the shearing angle.  
 
-### **C. System Design:** -
+### 3.3. System Design
 Steps related to image processing to detect plant diseases
  
 The whole process is divided into three stages:  
@@ -50,7 +50,7 @@ The whole process is divided into three stages:
 
 
 
-### **D. EXPERIMENTATION AND RESULT**: -
+### 3.4. EXPERIMENTATION AND RESULT**
 We only selected 400 images from each folder. Each image is converted into an array. In addition, we processed the input file by scaling the info points from [0, 255] (image minimum and most RGB values) to the vary [0, 1]. We then split the dataset into 70% of the training images and 30% for testing. Image generator objects are created which perform random rotations, movements, inversions, cultures, and parts of our image set.
  
 In the standard model, we use a "last channel" architecture, but we also build backend switches that support the "first channel". Then we do Conv => Relu => Pool first. Our Conv layer has 36 filters with 3 x 3 core and Relu activation (linear correction module). We apply batch normalization, maximum aggregation, and a 27% reduction (0.26).
