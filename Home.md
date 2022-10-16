@@ -69,7 +69,6 @@ Then we create two sets (Conv => Relu) * 2 => Pool blocks. Then just a series of
  
 We use Adam's Hard Optimizer for our model. Our network starts where we call model.fit_generator. Our aim is to add data, train-test data, and the no.of epochs we want to train. For this project, we used a value for epochs of 26.  
 
-![Graphs](https://github.com/soujanyanayak/easy-farming/blob/main/images/Graphs.png). 
 
 
 
