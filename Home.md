@@ -84,13 +84,13 @@ We use Adam's Hard Optimizer for our model. Our network starts where we call mod
 
 [1] David. P. Hughes, Marcel Salathe, "An open access repository of images on plant health to enable the development of mobile disease diagnostics". [arXiv:1511.08060](https://arxiv.org/abs/1511.08060) 
 
-[2]Sumit Kumar, Veerendra Chaudhary,Supriya Khaitan Chandra, "Plant Disease Detection Using CNN", Turkish Journal of Computer and Mathematics Education Vol.12 No.12 (2021), 2106-2112.[Turcomat](https://www.turcomat.org/index.php/turkbilmat/article/download/7743/6139/13981)
+[2] Sumit Kumar, Veerendra Chaudhary,Supriya Khaitan Chandra, "Plant Disease Detection Using CNN", Turkish Journal of Computer and Mathematics Education Vol.12 No.12 (2021), 2106-2112.[Turcomat](https://www.turcomat.org/index.php/turkbilmat/article/download/7743/6139/13981)
 
-[3]https://acadpubl.eu/hub/2018-120-6/8/731.pdf   
+[3] S. Arivazhagan, S.Vineth Ligi, "Mango Leaf Diseases Identification Using Convolutional Neural Network", International Journal of Pure and Applied Mathematics Volume 120 No. 6 2018, 11067-11079. [acadpubl](https://acadpubl.eu/hub/2018-120-6/8/731.pdf)
 
-[4] S. Arivazhagan, S.Vineth Ligi, "Mango Leaf Diseases Identification Using Convolutional Neural Network", International Journal of Pure and Applied Mathematics Volume 120 No. 6 2018, 11067-11079. [Medium](https://medium.com/@yrodriguezmd/modelling-for-leaf-disease-detection-e16554a14bee)   
+[4] Maria L Rodriguez, "Modelling for Leaf Disease Detection".[Medium](https://medium.com/@yrodriguezmd/modelling-for-leaf-disease-detection-e16554a14bee)   
  
 
-[5]https://books.google.com/books?hl=en&lr=&id=sd2cDwAAQBAJ&oi=fnd&pg=PA153&dq=Alvaro+Fuentes,+Sook+Yoon,+Sang+Kim,+and+Dong+Park.+2017.+A+robust+deep-learning-based+detector+for+real-time+tomato+plant+diseases+and+pests+recognition.+Sensors+(Basel)+17,+9+(2017),+2022.&ots=iLrL9LumXz&sig=2ebnvJ5hFyITTsbv3GUiVaomIWs#v=onepage&q&f=false 
+[5] Alvaro Fuentes, Sook Yoon, Sang Cheol Kim, Dong Sun Park, "A Robust Deep-Learning-Based Detector for Real-Time Tomato Plant Diseases and Pests Recognition", Sensors (Basel, Switzerland). [MDPI](https://books.google.com/books?hl=en&lr=&id=sd2cDwAAQBAJ&oi=fnd&pg=PA153&dq=Alvaro+Fuentes,+Sook+Yoon,+Sang+Kim,+and+Dong+Park.+2017.+A+robust+deep-learning-based+detector+for+real-time+tomato+plant+diseases+and+pests+recognition.+Sensors+(Basel)+17,+9+(2017),+2022.&ots=iLrL9LumXz&sig=2ebnvJ5hFyITTsbv3GUiVaomIWs#v=onepage&q&f=false)
 
 
