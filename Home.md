@@ -82,7 +82,7 @@ We use Adam's Hard Optimizer for our model. Our network starts where we call mod
 
 ## 5. References										
 
-[1] David. P. Hughes, Marcel Salathe, "An open access repository of images on plant health to enable the development of mobile disease diagnostics", Plant Village Data set](https://arxiv.org/abs/1511.08060)  
+[1] David. P. Hughes, Marcel Salathe, "An open access repository of images on plant health to enable the development of mobile disease diagnostics", [Plant Village Data set](https://arxiv.org/abs/1511.08060)  
 
 [2]https://www.turcomat.org/index.php/turkbilmat/article/download/7743/6139/13981 
 
