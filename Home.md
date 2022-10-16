@@ -29,22 +29,22 @@ We use Plant Village Dataset. The Plant Village dataset consists of 54303 health
 Image augmentation plays a key role in building an effective image classifier. Though datasets may contain anywhere from hundreds to a couple of thousand training examples, the variety might still not be enough to build an accurate model. Some of the many image augmentation options are flipping the image vertically/horizontally, rotating through various angles and scaling the image. These augmentations help increase the relevant data in a
 dataset. The size of each image in the Plant Village dataset is found to be 256 x 256 pixels. The data processing and image augmentation are done using Kera’s deep-learning framework.
  
-The augmentation options used for training are as follows:
+The augmentation options used for training are as follows:  
  
 ·Rotation - To rotate a training image randomly over various angles.  
-·Brightness - Helps the model to adapt to variations in lighting while feeding images of varying brightness during training. 
+·Brightness - Helps the model to adapt to variations in lighting while feeding images of varying brightness during training.   
 ·Shear - Adjust the shearing angle.  
 
 **C. System Design:** -
 Steps related to image processing to detect plant diseases
  
-The whole process is divided into three stages:
+The whole process is divided into three stages:  
  
-1.   Input images are first created by an Android device or uploaded to our web application by users.  
+1.   Input images are first created by an Android device or uploaded to our web application by users.    
  
 2.   Segmentation pre-processing includes the process of image segmentation, image enhancement and color space conversion. First, the digital image of the image is enhanced with a filter. Then convert each image into an array. Using the scientific name for Binarizes Diseases, each image name is converted to a binary field.  
  
-3.   CNN classifiers are trained to identify diseases in each plant class. Level 2 results are used to call up a classifier, which is trained to classify various diseases in that plant. If not present, the leaves are classified as "healthy".
+3.   CNN classifiers are trained to identify diseases in each plant class. Level 2 results are used to call up a classifier, which is trained to classify various diseases in that plant. If not present, the leaves are classified as "healthy".  
 
 
 
