@@ -65,14 +65,17 @@ We use Adam's Hard Optimizer for our model. Our network starts where we call mod
 
 
 ## 5. References					
-[1] Davinder Singh, Naman Jain, Pranjali Jain, Pratik Kayal, “PlantDoc: A Dataset for Visual Plant Disease Detection”. Dataset for the project. https://arxiv.org/pdf/1911.10317.pdf 
+[1] Davinder Singh, Naman Jain, Pranjali Jain, Pratik Kayal, “PlantDoc: A Dataset for Visual Plant Disease Detection”. Dataset for the project. https://arxiv.org/pdf/1911.10317.pdf   
 
-[2]https://www.turcomat.org/index.php/turkbilmat/article/download/7743/6139/13981
+[2]https://www.turcomat.org/index.php/turkbilmat/article/download/7743/6139/13981 
+
  
-[3]https://acadpubl.eu/hub/2018-120-6/8/731.pdf 
+[3]https://acadpubl.eu/hub/2018-120-6/8/731.pdf   
+
  
-[4] https://medium.com/@yrodriguezmd/modelling-for-leaf-disease-detection-e16554a14bee 
+[4] https://medium.com/@yrodriguezmd/modelling-for-leaf-disease-detection-e16554a14bee   
  
+
 [5]https://books.google.com/books?hl=en&lr=&id=sd2cDwAAQBAJ&oi=fnd&pg=PA153&dq=Alvaro+Fuentes,+Sook+Yoon,+Sang+Kim,+and+Dong+Park.+2017.+A+robust+deep-learning-based+detector+for+real-time+tomato+plant+diseases+and+pests+recognition.+Sensors+(Basel)+17,+9+(2017),+2022.&ots=iLrL9LumXz&sig=2ebnvJ5hFyITTsbv3GUiVaomIWs#v=onepage&q&f=false 
 
 
