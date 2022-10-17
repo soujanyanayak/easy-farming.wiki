@@ -42,7 +42,7 @@ The augmentation options used for training are as follows:
 ### 3.3. System Design
 Steps related to image processing to detect plant diseases. 
 
-![System Design](https://github.com/soujanyanayak/easy-farming/blob/main/images/System%20Design%201.png). 
+[[https://github.com/soujanyanayak/easy-farming/blob/main/images/sd.jpg]]
  
  
 The whole process is divided into three stages:  
@@ -53,10 +53,7 @@ The whole process is divided into three stages:
  
 3.   CNN classifiers are trained to identify diseases in each plant class. Level 2 results are used to call up a classifier, which is trained to classify various diseases in that plant. If not present, the leaves are classified as "healthy".  
 
-![](https://github.com/soujanyanayak/easy-farming/blob/main/images/System%20Design%202.png).  
-
-
-
+[[https://github.com/soujanyanayak/easy-farming/blob/main/images/tasks.jpg]]
 
 ### 3.4. Experimentation
 We only selected 400 images from each folder. Each image is converted into an array. In addition, we processed the input file by scaling the info points from [0, 255] (image minimum and most RGB values) to the vary [0, 1]. We then split the dataset into 70% of the training images and 30% for testing. Image generator objects are created which perform random rotations, movements, inversions, cultures, and parts of our image set.
@@ -67,22 +64,32 @@ Dropout is a control technology used to reduce neural network readjustment by pr
  
 Then we create two sets (Conv => Relu) * 2 => Pool blocks. Then just a series of fully connected layers (fully connected layers) => Relu.
  
-We use Adam's Hard Optimizer for our model. Our network starts where we call model.fit_generator. Our aim is to add data, train-test data, and the no.of epochs we want to train. For this project, we used a value for epochs of 26.  
+We use Adam's Hard Optimizer for our model. Our network starts where we call model.fit_generator. Our aim is to add data, train-test data, and the no.of epochs we want to train.  
 
+### 3.5. Result
 
+The result of will be the type of the disease identified by our system if the leaf is infected by a disease else the output will be Healthy for healthy leaves.
 
+For unhealthy leaves, along with the disease name, the user shall get a link to public article that has remedies for that disease.
+  
 
  
 ## 4. GUI interface
 
+### Home page
+Users can click on take photo to capture image of a plant.
+
 [[https://github.com/soujanyanayak/easy-farming/blob/main/images/screen1.png]]
 
-***
 
+### Camera Screen
 [[https://github.com/soujanyanayak/easy-farming/blob/main/images/screen2.jpg]]
 
-***
 
+### Result Screen
+The users can view the result, after capturing the image.
+Users can view the disease identified by our system and also click on the suggested remedy for that disease.
+Users can further click on Take Photo, if they want to try it again.
 [[https://github.com/soujanyanayak/easy-farming/blob/main/images/screen3.jpg]]
 
 ## 5. References										
