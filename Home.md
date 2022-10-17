@@ -23,7 +23,7 @@ We have the following components: Datasets, Data Processing and Argumentation, S
 
 
 ### 3.1. Datasets
-We use Plant Village Dataset. The Plant Village dataset consists of 54303 healthy and unhealthy leaf images divided into 38 categories by species and disease. We analyzed more than 30,000 images of plant leaves with distributed labels from 38 classes and we tried to predict the class of diseases. We resize the image to 256 × 256 pixels and perform optimization and model predictions on this compressed image.  
+We use Plant Village Dataset [1]. The Plant Village dataset consists of 54303 healthy and unhealthy leaf images divided into 38 categories by species and disease. We analyzed more than 30,000 images of plant leaves with distributed labels from 38 classes and we tried to predict the class of diseases. We resize the image to 256 × 256 pixels and perform optimization and model predictions on this compressed image.  
 
 ![DataSets](https://github.com/soujanyanayak/easy-farming/blob/main/images/Dataset.png). 
 
