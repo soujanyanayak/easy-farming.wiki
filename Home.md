@@ -10,9 +10,17 @@
 Easy-Farming is an android application to detect diseases in plants.
 
 ## 1. Goal
-Plant diseases are causing huge losses to farmers and affecting the food supply as well as farmers' income. Given that leaves are the primary source of nutrition for plants, it is crucial to identify leaf diseases as soon as possible. Disease in the leaf affects photosynthesis, which kills the plant. The type of disease is determined by the signs and the areas of the diseased leaves. In the past, identifying plant diseases was often done by skilled farmers examining plants on a regular basis. It was simple to recognize the infections in the case of small farms and implement prompt preventive and control measures. Large farms, however, find it to be time and money-consuming. Therefore, finding an automated, precise, quick, and less expensive system for identifying plant diseases is crucial.
+Plant diseases are causing huge losses to farmers and affecting the food supply as well as farmers' income. Given that leaves are the primary source of nutrition for plants, it is crucial to identify leaf diseases as soon as possible. Disease in the leaf affects photosynthesis, which kills the plant. The type of disease is determined by the signs and the areas of the diseased leaves. In the past, identifying plant diseases was often done by skilled farmers examining plants on a regular basis.
 
 The goal of our project is to improve the quality and quantity of crop production by detection of diseases in plants using Computer Vision.
+
+
+### 1.1.	Input
+Images of the plant leaves captured via android mobile camera. Model will be trained on the images of leaves. Hence images must consist of leaves as part of plant image.
+
+### 1.2.	Output
+Disease identified by our system as a label for unhealthy leaf and corresponding remedy pointing to online article, which can be clicked by user to read through it. If the leaf is healthy, then it label would state it as healthy.
+
 
 ## 2. Development Platform and Target AVD and Device
 We will target API 30, Android 11.0, using OpenCV version 4.6.0 in AndroidStudio and will test on Samsung Galaxy S8+
@@ -56,15 +64,14 @@ The whole process is divided into three stages:
 [[https://github.com/soujanyanayak/easy-farming/blob/main/images/tasks.jpg]]
 
 ### 3.4. Experimentation
-We only selected 400 images from each folder. Each image is converted into an array. In addition, we processed the input file by scaling the info points from [0, 255] (image minimum and most RGB values) to the vary [0, 1]. We then split the dataset into 70% of the training images and 30% for testing. Image generator objects are created which perform random rotations, movements, inversions, cultures, and parts of our image set.
- 
-In the standard model, we use a "last channel" architecture, but we also build backend switches that support the "first channel". Then we do Conv => Relu => Pool first. Our Conv layer has 36 filters with 3 x 3 core and Relu activation (linear correction module). We apply batch normalization, maximum aggregation, and a 27% reduction (0.26).
- 
-Dropout is a control technology used to reduce neural network readjustment by preventing the correction of complex collaborative data for training. This is a very effective method for averaging neural network models.
- 
-Then we create two sets (Conv => Relu) * 2 => Pool blocks. Then just a series of fully connected layers (fully connected layers) => Relu.
- 
-We use Adam's Hard Optimizer for our model. Our network starts where we call model.fit_generator. Our aim is to add data, train-test data, and the no.of epochs we want to train.  
+
+We will follow [2] for our model. Each image will be converted into an array. We will scale the points from [0, 255] (image minimum and most RGB values) to the vary [0, 1]. We then split the dataset into 70% of the training images and 30% for testing. 
+
+Image generator objects are created which perform random rotations, movements, inversions, cultures, and parts of our image set.   In the standard model, we use a "last channel" architecture, but we also build backend switches that support the "first channel". Then we do Conv => Relu => Pool first. Our Conv layer has 36 filters with 3 x 3 core and Relu activation (linear correction module). We apply batch normalization, maximum aggregation, and a 27% reduction (0.26).   
+
+Dropout is a control technology used to reduce neural network readjustment by preventing the correction of complex collaborative data for training. This is a very effective method for averaging neural network models.   Then we create two sets (Conv => Relu) * 2 => Pool blocks. Then just a series of fully connected layers (fully connected layers) => Relu.   
+
+We use Adam's Hard Optimizer for our model. Our network starts where we call model.fit_generator. Our aim is to add data, train-test data, and the no.of epochs we want to train.
 
 ### 3.5. Result
 
