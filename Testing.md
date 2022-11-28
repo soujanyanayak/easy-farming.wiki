@@ -1,8 +1,8 @@
-1. 
+1. Bacterial Spot
 |![image](https://user-images.githubusercontent.com/24238837/204400632-e2828c6f-bcbd-45c3-a995-591129b0ef92.png)|![image](https://user-images.githubusercontent.com/24238837/204400443-6afc5c90-52ce-4871-bbc3-1dfade8d67c2.png)|
 | :---: | --- |
 
-2. 
+2. Blight
 
 |![image](https://user-images.githubusercontent.com/24238837/204402272-85a73249-c313-48e0-b1e3-3bd0faeb05c9.png)|![image](https://user-images.githubusercontent.com/24238837/204402358-0f0ae3cc-d9b9-4525-b2a1-a7e4d5046442.png)|
 | :---: | --- |
