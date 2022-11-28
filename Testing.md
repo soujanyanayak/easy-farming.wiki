@@ -8,4 +8,9 @@
 |![image](https://user-images.githubusercontent.com/24238837/204402272-85a73249-c313-48e0-b1e3-3bd0faeb05c9.png)|![image](https://user-images.githubusercontent.com/24238837/204402358-0f0ae3cc-d9b9-4525-b2a1-a7e4d5046442.png)|
 | :---: | --- |
 
-3.
+3. Yellow Virus
+
+|![image](https://user-images.githubusercontent.com/24238837/204402936-67072def-089c-41cf-b1da-fbfcf58e8ae0.png)|
+![image](https://user-images.githubusercontent.com/24238837/204402996-0838c0e9-ebc4-4944-b145-a47196816b34.png)|
+| :---: | --- |
+
