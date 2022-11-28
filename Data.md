@@ -32,7 +32,7 @@ Data is divided as: Training set = 693 images, Validation set = 39 images, Testi
 
 Image size: 400 x 400
 
-### Augmentation: We applied below augmentations to the images.
+### Augmentation: We applied augmentations to the images.
 * 90° Rotate: Clockwise, Counter-Clockwise, Upside Down
 * Saturation: Between -25% and +25%
 * Brightness: Between -25% and +25%
