@@ -7,7 +7,19 @@ The data was collected in the form of raw images from various data repositories 
 We annotated all the images in Roboflow.
 [Roboflow Project for Plant Disease Detection](https://universe.roboflow.com/csueb/plant-diseases-c2yf6)
 
-Google Drive: [Plant Disease data set](https://drive.google.com/drive/folders/1hi8QKtmEjxflKNh_KX1tNwOvZZlQ9LTO?usp=sharing)
+### Google Drive: [Plant Disease data set](https://drive.google.com/drive/folders/1hi8QKtmEjxflKNh_KX1tNwOvZZlQ9LTO?usp=sharing)
+
+Data is divided as: Training set = 636 images, Validation set = 57 images, Testing Set = 30 images
+
+Image size: 400 x 400
+
+Augmentation: We applied augmentation on images as below
+* 90° Rotate: Clockwise, Counter-Clockwise
+* Hue: Between -25° and +25°
+* Exposure: Between -40% and +40%
+* Bounding Box: Flip: Horizontal
+* Bounding Box: Brightness: Between -25% and +25%
+
 
 ## Data for Plant Leaf Detection
 
@@ -16,13 +28,13 @@ The same images used for plant disease detection were annotated for Leaf detecti
 
 Google Drive: [Plant Leaf data set](https://drive.google.com/drive/folders/1Ahi3H8GP8AC-7pWdT8zjucaeTlcRTmTq?usp=sharing)
 
-Data is divided as below: Training set = 693 images, Validation set = 39 images, Testing Set = 16 images.
+Data is divided as: Training set = 693 images, Validation set = 39 images, Testing Set = 16 images
 
 Image size: 400 x 400
 
 Augmentation: We applied below augmentations to the images.
-90° Rotate: Clockwise, Counter-Clockwise, Upside Down
-Saturation: Between -25% and +25%
-Brightness: Between -25% and +25%
-Noise: Up to 5% of pixels
-Bounding Box: Noise: Up to 5% of pixels
+* 90° Rotate: Clockwise, Counter-Clockwise, Upside Down
+* Saturation: Between -25% and +25%
+* Brightness: Between -25% and +25%
+* Noise: Up to 5% of pixels
+* Bounding Box: Noise: Up to 5% of pixels
