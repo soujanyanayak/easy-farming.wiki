@@ -13,7 +13,7 @@ Data is divided as: Training set = 636 images, Validation set = 57 images, Testi
 
 Image size: 400 x 400
 
-Augmentation: We applied augmentation on images as below
+### Augmentation: We applied augmentation on images as below
 * 90° Rotate: Clockwise, Counter-Clockwise
 * Hue: Between -25° and +25°
 * Exposure: Between -40% and +40%
@@ -26,13 +26,13 @@ Augmentation: We applied augmentation on images as below
 The same images used for plant disease detection were annotated for Leaf detection.
 [Roboflow Project for Leaf Detection](https://universe.roboflow.com/csueb/leaf-detection-3yq5n)
 
-Google Drive: [Plant Leaf data set](https://drive.google.com/drive/folders/1Ahi3H8GP8AC-7pWdT8zjucaeTlcRTmTq?usp=sharing)
+### Google Drive: [Plant Leaf data set](https://drive.google.com/drive/folders/1Ahi3H8GP8AC-7pWdT8zjucaeTlcRTmTq?usp=sharing)
 
 Data is divided as: Training set = 693 images, Validation set = 39 images, Testing Set = 16 images
 
 Image size: 400 x 400
 
-Augmentation: We applied below augmentations to the images.
+### Augmentation: We applied below augmentations to the images.
 * 90° Rotate: Clockwise, Counter-Clockwise, Upside Down
 * Saturation: Between -25% and +25%
 * Brightness: Between -25% and +25%
