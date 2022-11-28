@@ -12,13 +12,13 @@ We annotated all the images in Roboflow and exported as Pascal VOC format.
 Data is divided as: Training set = 636 images, Validation set = 57 images, Testing Set = 30 images
 
 Data is stored in folders as below:
-train - images for training
-valid - images for validation
-test - images for test
-train_annotations - .xml files of annotation of train images
-valid_annotations - .xml files of annotation of valid images
-test_annotations - .xml files of annotation of test images
-label_map.pbtxt - contains label mappings
+* train - images for training
+* valid - images for validation
+* test - images for test
+* train_annotations - .xml files of annotation of train images
+* valid_annotations - .xml files of annotation of valid images
+* test_annotations - .xml files of annotation of test images
+* label_map.pbtxt - contains label mappings
 
 Image size: 400 x 400
 
@@ -40,13 +40,13 @@ The same images used for plant disease detection were annotated for Leaf detecti
 Data is divided as: Training set = 693 images, Validation set = 39 images, Testing Set = 16 images
 
 Data is stored in folders as below:
-train - images for training
-valid - images for validation
-test - images for test
-train_annotations - .xml files of annotation of train images
-valid_annotations - .xml files of annotation of valid images
-test_annotations - .xml files of annotation of test images
-label_map.pbtxt - contains label mappings
+* train - images for training
+* valid - images for validation
+* test - images for test
+* train_annotations - .xml files of annotation of train images
+* valid_annotations - .xml files of annotation of valid images
+* test_annotations - .xml files of annotation of test images
+* label_map.pbtxt - contains label mappings
 
 Image size: 400 x 400
 
@@ -56,3 +56,5 @@ Image size: 400 x 400
 * Brightness: Between -25% and +25%
 * Noise: Up to 5% of pixels
 * Bounding Box: Noise: Up to 5% of pixels
+
+Initial training was performed on runtime with CPU. This data was later copied to Google compute engine for training using GPU runtime
