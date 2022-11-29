@@ -6,6 +6,10 @@ Training was performed on Google compute engine using GPU runtime.
 The data was collected in the form of raw images from various data repositories like Plant Village, PlantDoc and Google images.
 We annotated all the images in Roboflow and exported as Pascal VOC format.
 
+|![image](https://user-images.githubusercontent.com/24238837/204426073-92887417-c6b9-4950-a1b8-487ae67ab96e.png)|
+| Sample Raw images before annotation|
+
+
 ### Google Drive: [Plant Disease data set](https://drive.google.com/drive/folders/1hi8QKtmEjxflKNh_KX1tNwOvZZlQ9LTO?usp=sharing)
 
 Data is divided as: Training set = 636 images, Validation set = 57 images, Testing Set = 30 images
