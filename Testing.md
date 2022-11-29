@@ -18,7 +18,7 @@
 |![image](https://user-images.githubusercontent.com/24238837/204404942-b097ba21-07b8-4226-a47b-2a63f01a2578.png)|![image](https://user-images.githubusercontent.com/24238837/204404803-129c5799-9821-48df-8baf-761c769084fd.png)|
 | :---: | --- |
 
-5. Yellow Virus - Success
+5. Yellow Virus - Fail
 
 |![image](https://user-images.githubusercontent.com/24238837/204406497-37ca8808-ba34-43c2-8cdd-5e02bd00c235.png)|![image](https://user-images.githubusercontent.com/24238837/204406375-d8b33e47-9e62-4764-9c92-a98bcb79bf57.png)|
 | :---: | --- |
