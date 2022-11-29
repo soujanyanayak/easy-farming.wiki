@@ -40,13 +40,13 @@ We have the following components: Datasets, Data Processing and Argumentation, S
 We will use open-source raw images from various datasets like Plantdoc and Plant Village, to identify 4 types of diseases - Mosaic Virus, Yellow Virus, Blight, and Bacterial Spot. We will focus on tomato plants for this disease detection based on the data we have collected. As most of the datasets are very ideal and not based on real-time scenarios, we will be filtering the data so that images consist of multiple leaves rather than individual leaves.   
 
 
-![Picture1](https://user-images.githubusercontent.com/78173069/204444456-b20a32d2-bf94-4ac6-9194-8c0fd645ed1b.jpg)
+![Blight][Picture1](https://user-images.githubusercontent.com/78173069/204444456-b20a32d2-bf94-4ac6-9194-8c0fd645ed1b.jpg)
  
-![Picture2](https://user-images.githubusercontent.com/78173069/204445380-0acf8397-bc58-4eb7-938d-71009b4b1447.jpg). 
+![Mosaic Virus][Picture2](https://user-images.githubusercontent.com/78173069/204445380-0acf8397-bc58-4eb7-938d-71009b4b1447.jpg). 
 
-![Picture3](https://user-images.githubusercontent.com/78173069/204445398-496bffe8-bd57-4980-8ef0-73b4f62a69bd.jpg). 
+![Bacterial Spot][Picture3](https://user-images.githubusercontent.com/78173069/204445398-496bffe8-bd57-4980-8ef0-73b4f62a69bd.jpg). 
 
-![Picture4](https://user-images.githubusercontent.com/78173069/204445425-682ef1a6-c356-4909-80ef-833518eebb24.jpg). 
+![Yellow Virus][Picture4](https://user-images.githubusercontent.com/78173069/204445425-682ef1a6-c356-4909-80ef-833518eebb24.jpg). 
 
 
 
@@ -55,7 +55,6 @@ Image augmentation plays a key role in building an effective image classifier. S
 We have collected all the raw images from various datasets which will be stored in the Roboflow workspace for annotation. And then we will download the dataset in Pascal VOC format to be consumed in our training.  
  
 
-![](https://github.com/soujanyanayak/easy-farming/blob/main/images/Detailed%20Image.png)     
 
 ### 3.3. System Design
 Steps related to image processing to detect plant diseases. 
@@ -70,12 +69,9 @@ The whole process is divided into the following:  
 4.     Calculate the area of bounding boxes of both leaf detection and disease detection. Next calculate the percentage of diseases infection as 
 
 
-        %    𝑖𝑛𝑓𝑒𝑐𝑡𝑖𝑜𝑛  =    𝐴𝑟𝑒𝑎   𝑜𝑓   𝑎𝑙𝑙   𝑏𝑜𝑢𝑛𝑑𝑖𝑛𝑔   𝑏𝑜𝑥𝑒𝑠  𝑜𝑓  𝑑𝑖𝑠𝑒𝑎𝑠𝑒
-                                    ————————————————————————     
-                                  𝐴𝑟𝑒𝑎   𝑜𝑓   𝑏𝑜𝑢𝑛𝑑𝑖𝑛𝑔  𝑏𝑜𝑥𝑒𝑠  𝑜𝑓  𝑙𝑒𝑎𝑣𝑒𝑠
-  
-
-
+        %    𝑖𝑛𝑓𝑒𝑐𝑡𝑖𝑜𝑛  =    𝐴𝑟𝑒𝑎   𝑜𝑓   𝑎𝑙𝑙   𝑏𝑜𝑢𝑛𝑑𝑖𝑛𝑔   𝑏𝑜𝑥𝑒𝑠  𝑜𝑓  𝑑𝑖𝑠𝑒𝑎𝑠𝑒 / 𝐴𝑟𝑒𝑎   𝑜𝑓   𝑏𝑜𝑢𝑛𝑑𝑖𝑛𝑔  𝑏𝑜𝑥𝑒𝑠  𝑜𝑓  𝑙𝑒𝑎𝑣𝑒𝑠
+                  
+                                 
 
 ### 3.4. Result
    
