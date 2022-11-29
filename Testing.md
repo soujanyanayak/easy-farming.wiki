@@ -7,6 +7,8 @@ Green bounding box is for leaf and Red bounding box for the disease.
 Based on the testing performed by us, we see that leaf detection has been quite successful. Overall goal was to detect diseases and the model is able to successfully detect diseases in 7 out of 10 images randomly chosen for testing. 
 Among those images, accuracy of detecting the class - 'Blight' is high compared to other diseases.
 
+Though the model is able to detect leaves or diseases, it is unable to detect all leaves or all disease areas in the image.
+
 
 ## Test Results
 
