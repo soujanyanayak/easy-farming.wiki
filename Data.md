@@ -7,6 +7,7 @@ The data was collected in the form of raw images from various data repositories 
 We annotated all the images in Roboflow and exported as Pascal VOC format.
 
 |![image](https://user-images.githubusercontent.com/24238837/204426073-92887417-c6b9-4950-a1b8-487ae67ab96e.png)|
+| :---: | 
 | Sample Raw images before annotation|
 
 
