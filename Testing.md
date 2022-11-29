@@ -30,7 +30,8 @@
 
 7. Blight - Success
 
-||![image](https://user-images.githubusercontent.com/24238837/204408643-ea1ad96b-9dda-4b25-89e6-4534e715dfc7.png)|
+|![image](https://user-images.githubusercontent.com/24238837/204409609-10572cdb-2f60-46f6-b892-2a6f095d14eb.png)|![image](https://user-images.githubusercontent.com/24238837/204408643-ea1ad96b-9dda-4b25-89e6-4534e715dfc7.png)|
+| :---: | --- |
 
 8. Yellow Virus - Success
 
