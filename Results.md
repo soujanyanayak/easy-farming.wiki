@@ -1,7 +1,11 @@
 We trained Leaf model for 600 epochs and disease model for 3500 epochs.
 
 
-## Tensor Board Results of collab training for Plant Leaf detection
+# Tensor Board Results of collab training for Plant Leaf detection
+
+Average Precision is increasing with epochs, but there are many highs and lows, this could be due to inadequate data.
+Learning rate varies with epochs but after 350 epochs the learning rate is consistently increasing.
+Epoch Loss is decreasing for training as epochs increase but the validation doesn’t decline with same slope as Learning. This could be due to diversity of training data set is not enough for validation.
 
 AP
 
@@ -31,7 +35,11 @@ Evaluation Loss
 
 ![image](https://user-images.githubusercontent.com/24238837/204422200-0f034b03-1f56-45b0-9a32-38803a69c4ca.png)
 
-## Tensor Board Results of collab training for Plant disease detection
+# Tensor Board Results of collab training for Plant disease detection
+
+Average precision is not varying much after initial increase.
+Learning rate has lot of highs and lows and is not as expected. This could be due to the amount of data we chose for training being very less.
+Epoch  loss sees steady decline for training unlike validation. This could be again due to inadequate diversity in data of training or overfitting. But most likely later as the data set was very small.
 
 AP
 
