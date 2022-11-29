@@ -13,7 +13,7 @@
 |![image](https://user-images.githubusercontent.com/24238837/204402936-67072def-089c-41cf-b1da-fbfcf58e8ae0.png)|![image](https://user-images.githubusercontent.com/24238837/204402996-0838c0e9-ebc4-4944-b145-a47196816b34.png)|
 | :---: | --- |
 
-4. Mosaic virus - Success
+4. Mosaic virus - Fail
 
 |![image](https://user-images.githubusercontent.com/24238837/204404942-b097ba21-07b8-4226-a47b-2a63f01a2578.png)|![image](https://user-images.githubusercontent.com/24238837/204404803-129c5799-9821-48df-8baf-761c769084fd.png)|
 | :---: | --- |
