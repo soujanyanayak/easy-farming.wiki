@@ -24,6 +24,7 @@
 | :---: | --- |
 
 6. Blight - Success
+
 |![image](https://user-images.githubusercontent.com/24238837/204408073-026db899-3882-42b6-a588-8c7cb0c9ee82.png)|![image](https://user-images.githubusercontent.com/24238837/204407849-2ea36f32-84ca-45c7-89b4-2c43d720ff7a.png)|
 | :---: | --- |
 
