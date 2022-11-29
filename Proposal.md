@@ -15,15 +15,18 @@ The goal of our project is to improve the quality and quantity of crop productio
 Easy farming is an android app that will help farmers in identifying diseases in their plants by taking images of the infection and estimating the percentage of disease infection in leaves. 
 
 
-
-
 ### 1.1 Input
-Images of the plant leaves were captured via an android mobile camera. The model will be trained on the images of leaves. Hence images must consist of leaves as part of the plant image.
+Images of the plant leaves were captured via an android mobile camera. The model will be trained on the images of leaves. Hence images must consist of leaves as part of the plant image.  
+
+![Input](https://user-images.githubusercontent.com/78173069/204445156-db1c9627-9096-4c4f-80a9-712933d609cd.jpg)
 
 ### 1.2.Output
 Diseases identified by our system as a label for unhealthy leaves and corresponding remedy pointing to online article, which can be clicked by users to read through it. If the leaf is healthy, then its label would state it as healthy.  
  
 In addition, the application would give the percentage of infection in the image. 
+
+![Output](https://user-images.githubusercontent.com/78173069/204445261-c452df60-0bc1-40ca-8f3c-62f5e95e08f8.jpg). 
+
 
 ## 2. Development Platform and Target AVD and Device
 We will target API 30, Android 11.0, using OpenCV version 4.6.0 in AndroidStudio and will test on Samsung Galaxy S8+
@@ -39,6 +42,13 @@ We will use open-source raw images from various datasets like Plantdoc and Plant
 
 ![Picture1](https://user-images.githubusercontent.com/78173069/204444456-b20a32d2-bf94-4ac6-9194-8c0fd645ed1b.jpg)
  
+![Picture2](https://user-images.githubusercontent.com/78173069/204445380-0acf8397-bc58-4eb7-938d-71009b4b1447.jpg). 
+
+![Picture3](https://user-images.githubusercontent.com/78173069/204445398-496bffe8-bd57-4980-8ef0-73b4f62a69bd.jpg). 
+
+![Picture4](https://user-images.githubusercontent.com/78173069/204445425-682ef1a6-c356-4909-80ef-833518eebb24.jpg). 
+
+
 
 ### 3.2. Data Processing and Argumentation
 Image augmentation plays a key role in building an effective image classifier. Some of the image augmentation options that we will use are flipping the image vertically/horizontally, rotating through various angles, and scaling the image. These augmentations help increase the relevant data in a dataset. We will resize the image to 400 x 400 pixels and perform optimization and model predictions on this image. 
@@ -69,7 +79,7 @@ The whole process is divided into the following:  
 
 ### 3.4. Result
    
-The result of will be the type of the disease identified by our system along with the bounding box for the disease. In addition to this the app will calculate the percentage of the area of infected disease when compared to the area of leaves in the image which is the approximate estimation of % the region infected.   
+The result will be the type of disease identified by our system along with the bounding box for the disease. In addition to this the app will calculate the percentage of the area of infected disease when compared to the area of leaves in the image which is the approximate estimation of % the region infected.   
 
   
 
@@ -77,7 +87,7 @@ The result of will be the type of the disease identified by our system along wit
 ## 4. GUI interface
 
 ### Home page
-Users can click on take photo to capture the image of a plant.
+Users can click on take photo to capture an image of a plant.
 
 [[https://github.com/soujanyanayak/easy-farming/blob/main/images/screen1.png]]
 
@@ -89,8 +99,10 @@ Users can click on take photo to capture the image of a plant.
 ### Result Screen
 The users can view the result, after capturing the image.
 Users can view the disease identified by our system and also click on the suggested remedy for that disease.
-Users can further click on Take Photo if they want to try it again.
-[[https://github.com/soujanyanayak/easy-farming/blob/main/images/screen3.jpg]]
+Users can further click on Take Photo if they want to try it again.  
+
+![Screen3](https://user-images.githubusercontent.com/78173069/204445499-aa78e262-9f1e-4876-966a-8ac49fb06a8c.jpg)
+
 
 ## 5. References										
 
