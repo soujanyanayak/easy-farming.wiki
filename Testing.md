@@ -38,4 +38,9 @@
 |![image](https://user-images.githubusercontent.com/24238837/204409431-1103a304-592e-482c-9408-d58184f3f51c.png)|![image](https://user-images.githubusercontent.com/24238837/204409130-d49693cc-e2cf-4558-b485-de7faf3e7814.png)|
 | :---: | --- |
 
+9. Mosaic Virus - Success
+
+|![image](https://user-images.githubusercontent.com/24238837/204410618-fb238ef7-ef86-4e2b-94b6-a1b938032543.png)|![image](https://user-images.githubusercontent.com/24238837/204410534-c0da2eff-bc49-4176-b599-5e7757f96946.png)|
+| :---: | --- |
+
 
