@@ -1,3 +1,14 @@
+## Summary of Testing
+
+There are two detections to be performed on the images. One is for leaf and another for disease in leaf.
+
+
+Based on the testing performed by us, we see that leaf detection has been quite successful. Overall goal was to detect diseases and the model is able to successfully detect diseases in 7 out of 10 images randomly chosen for testing. 
+Among those images, accuracy of detecting the class - 'Blight' is high compared to other diseases.
+
+
+## Test Results
+
 1. Bacterial Spot - Success
 
 |![image](https://user-images.githubusercontent.com/24238837/204400632-e2828c6f-bcbd-45c3-a995-591129b0ef92.png)|![image](https://user-images.githubusercontent.com/24238837/204400443-6afc5c90-52ce-4871-bbc3-1dfade8d67c2.png)|
