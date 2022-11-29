@@ -40,16 +40,20 @@ We have the following components: Datasets, Data Processing and Argumentation, S
 We will use open-source raw images from various datasets like Plantdoc and Plant Village, to identify 4 types of diseases - Mosaic Virus, Yellow Virus, Blight, and Bacterial Spot. We will focus on tomato plants for this disease detection based on the data we have collected. As most of the datasets are very ideal and not based on real-time scenarios, we will be filtering the data so that images consist of multiple leaves rather than individual leaves.   
 
 
-![Blight](https://user-images.githubusercontent.com/78173069/204444456-b20a32d2-bf94-4ac6-9194-8c0fd645ed1b.jpg)
+![Blight](https://user-images.githubusercontent.com/78173069/204444456-b20a32d2-bf94-4ac6-9194-8c0fd645ed1b.jpg). 
+
 Blight. 
  
 ![Mosaic Virus](https://user-images.githubusercontent.com/78173069/204445380-0acf8397-bc58-4eb7-938d-71009b4b1447.jpg). 
+
 Mosaic Virus. 
 
 ![Bacterial Spot](https://user-images.githubusercontent.com/78173069/204445398-496bffe8-bd57-4980-8ef0-73b4f62a69bd.jpg). 
+
 Bacterial Spot. 
 
 ![Yellow Virus](https://user-images.githubusercontent.com/78173069/204445425-682ef1a6-c356-4909-80ef-833518eebb24.jpg). 
+
 Yellow Virus. 
 
 
