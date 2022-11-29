@@ -12,7 +12,9 @@ Though the model is able to detect leaves or diseases, it is unable to detect al
 ## Challenges
 
 * Amount of data: Most of the images available are unrealistic consisting of single leaf plucked and placed on black background. We had to eliminate such images from our dataset and this reduced the dataset size we had.
+
 * Authenticity of images: Some images of different classes look alike and are misleading to human eye (Example: Bacterial spot and Blight zoomed out images). Hence we cannot verify if all the data available from open source are classified correctly for each disease class.
+
 * Diversity of data: The images we had are not diverse enough for improved accuracy.
 
 
