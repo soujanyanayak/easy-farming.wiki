@@ -43,4 +43,9 @@
 |![image](https://user-images.githubusercontent.com/24238837/204410618-fb238ef7-ef86-4e2b-94b6-a1b938032543.png)|![image](https://user-images.githubusercontent.com/24238837/204410534-c0da2eff-bc49-4176-b599-5e7757f96946.png)|
 | :---: | --- |
 
+10. Bacterial Spot - Fail
+
+|![image](https://user-images.githubusercontent.com/24238837/204411239-bea83d3c-b1e5-41ae-be52-63e5756faf3d.png)|![image](https://user-images.githubusercontent.com/24238837/204411109-0942023b-1961-46d7-82ba-a61bc873b639.png)|
+| :---: | --- |
+
 
