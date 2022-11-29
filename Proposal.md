@@ -36,7 +36,9 @@ We have the following components: Datasets, Data Processing and Argumentation, S
 ### 3.1. Datasets
 We will use open-source raw images from various datasets like Plantdoc and Plant Village, to identify 4 types of diseases - Mosaic Virus, Yellow Virus, Blight, and Bacterial Spot. We will focus on tomato plants for this disease detection based on the data we have collected. As most of the datasets are very ideal and not based on real-time scenarios, we will be filtering the data so that images consist of multiple leaves rather than individual leaves.   
 
-![DataSets](https://github.com/soujanyanayak/easy-farming/blob/main/images/Dataset.png). 
+
+![Picture1](https://user-images.githubusercontent.com/78173069/204444456-b20a32d2-bf94-4ac6-9194-8c0fd645ed1b.jpg)
+ 
 
 ### 3.2. Data Processing and Argumentation
 Image augmentation plays a key role in building an effective image classifier. Some of the image augmentation options that we will use are flipping the image vertically/horizontally, rotating through various angles, and scaling the image. These augmentations help increase the relevant data in a dataset. We will resize the image to 400 x 400 pixels and perform optimization and model predictions on this image. 
