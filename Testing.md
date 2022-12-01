@@ -2,7 +2,7 @@
 
 There are two detections to be performed on the images. One is for leaf and another for disease in leaf.
 
-Based on the testing performed by us, we see that leaf detection has been quite successful. Overall goal was to detect diseases and the model is able to successfully detect diseases in 7 out of 10 images randomly chosen for testing. 
+Based on the testing performed by us, we see that leaf detection has been quite successful. Overall goal was to detect diseases and the model is able to successfully detect diseases in 7 out of 10 images randomly chosen for testing and 10 out of 10 images were able to detect leaf in them, but not all leaves in the image were detected.
 
 Among those images, accuracy of detecting the class - 'Blight' is high compared to other diseases.
 
